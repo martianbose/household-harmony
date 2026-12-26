@@ -1,0 +1,15 @@
+{
+  "threshold": 75.0,
+  "members": [
+    "adult-a",
+    "adult-b"
+  ],
+  "expenses": [
+    {
+      "item": "groceries-sample",
+      "amount": 120.0,
+      "category": "needs",
+      "paid_by": "adult-a"
+    }
+  ]
+}
