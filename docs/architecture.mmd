@@ -1,0 +1,6 @@
+flowchart TB
+  A1[Adults] --> C1[Capacity & Check-Ins]
+  K1[Kids] --> C2[Study Checks & Routines]
+  C1 & C2 --> E1[Engines: scheduler, kids, ledger, checkins]
+  E1 --> S1[(Encrypted Local Store)]
+  E1 --> D1[Neutral Sunday Digest]

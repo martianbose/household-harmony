@@ -1,0 +1,1 @@
+{"type":"object","required":["subject","due_date","confidence"],"properties":{"subject":{"type":"string"},"due_date":{"type":"string"},"confidence":{"type":"integer","minimum":1,"maximum":5},"blocker":{"type":["string","null"]}}}
