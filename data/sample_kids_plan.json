@@ -1,0 +1,32 @@
+{
+  "household_alias": "sample-home-01",
+  "items": [
+    {
+      "learner_alias": "kid-a",
+      "age_tier": "foundation",
+      "subject": "Math",
+      "due_date": "2026-12-28",
+      "confidence": 2,
+      "focused_minutes": 25,
+      "blocker": "word problems"
+    },
+    {
+      "learner_alias": "kid-b",
+      "age_tier": "guided-autonomy",
+      "subject": "Biology",
+      "due_date": "2027-01-02",
+      "confidence": 4,
+      "focused_minutes": 45,
+      "blocker": null
+    },
+    {
+      "learner_alias": "kid-c",
+      "age_tier": "coach-mode",
+      "subject": "History",
+      "due_date": "2026-12-27",
+      "confidence": 3,
+      "focused_minutes": 30,
+      "blocker": null
+    }
+  ]
+}
